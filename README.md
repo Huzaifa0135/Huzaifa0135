@@ -1,125 +1,165 @@
-# Hi, I'm Muhammad Huzaifa 👋
+<!-- ANIMATED HEADER -->
 
-### Full-Stack Developer | Building Modern, Scalable & User-Focused Web Applications
+<div align="center">
 
-I'm a dedicated Full-Stack Developer passionate about designing and developing modern, responsive, and scalable web applications. I work across frontend and backend technologies to build intuitive user interfaces, reliable server-side solutions, and efficient database integrations.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:075985,100:06B6D4&height=220&section=header&text=Muhammad%20Huzaifa&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer&descSize=20&descAlignY=55" />
 
-I enjoy transforming ideas into practical digital solutions through clean code, thoughtful development practices, and continuous learning. My focus is on building maintainable applications that deliver meaningful user experiences and solve real-world problems.
+<!-- ANIMATED TYPING -->
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Building+Modern+Web+Applications;React.js+%7C+Next.js+%7C+Node.js;Turning+Ideas+Into+Digital+Solutions" alt="Typing SVG" />
 
+<br/>
 
-## 👨‍💻 About Me
+<img src="https://komarev.com/ghpvc/?username=Huzaifa0135&label=Profile%20Views&color=0891b2&style=for-the-badge" alt="Profile Views" />
 
-- 💻 Focused on modern full-stack web development and application engineering.
-- 🚀 Building responsive, interactive, and scalable web applications.
-- ⚙️ Working with frontend frameworks, backend technologies, and database systems.
-- 🔗 Interested in RESTful API development, database architecture, and application security.
-- 🏗️ Currently developing **EasyProperty**, a real-estate portal project.
-- 📚 Continuously exploring emerging technologies and improving my problem-solving skills.
+</div>
 
+👨‍💻 About Me
 
+Hello! I'm Muhammad Huzaifa, a passionate Full-Stack Developer focused on building modern, responsive, scalable, and user-focused web applications.
 
-## 🛠️ Technical Skills
+I enjoy transforming ideas into practical digital solutions through clean code, thoughtful engineering, and continuous learning.
 
-### Frontend Development
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- Bootstrap
-- React.js
-- Tailwind CSS
-- Next.js
+💻 Focused on modern full-stack development.
+🚀 Building responsive and scalable web applications.
+⚙️ Experienced with frontend, backend, and database technologies.
+🔗 Interested in RESTful APIs, database architecture, and application security.
+🏗️ Currently developing EasyProperty, a real-estate portal.
+📚 Continuously learning and exploring emerging technologies.
+🛠️ Technical Skills
+🎨 Frontend Development
 
-### Backend Development
-- Node.js
-- Express.js
-- RESTful API Development
-- Server-Side Development
-- Authentication & Authorization
+<div align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,tailwind,nextjs,ts&perline=8" />
+</div>
 
-### Database & ORM
-- MongoDB
-- PostgreSQL
-- Prisma ORM
-- Database Design & Integration
+⚙️ Backend Development
 
-### Development Tools
-- Git & GitHub
-- Visual Studio Code
-- Postman
-- npm
-- Figma
+<div align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express&perline=8" />
+</div>
 
+RESTful API Development
+Server-Side Development
+Authentication & Authorization
+🗄️ Database & ORM
 
+<div align="left">
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma&perline=8" />
+</div>
 
-## 🚀 Featured Projects
+Database Design & Integration
+PostgreSQL
+MongoDB
+Prisma ORM
+🔧 Development Tools
 
-### 01. GCT Website
+<div align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma&perline=8" />
+</div>
+
+🚀 Featured Projects
+01. GCT Website
 
 A modern web development project designed to establish an informative and user-friendly digital presence for Government College of Technology, Bhakkar.
 
-**Technology Stack:**
-- Frontend: HTML5, CSS3, JavaScript, React.js
-- Backend: Node.js, Express.js
+Technology Stack
 
-**Key Development Areas:**
-- Responsive User Interface
-- Interactive Frontend Components
-- Backend Development
-- RESTful API Integration
+Frontend: HTML5, CSS3, JavaScript, React.js
+Backend: Node.js, Express.js
 
-### 02. EasyProperty
+Key Development Areas
 
-A real-estate portal project focused on simplifying property discovery, listing management, and property-related interactions through a centralized digital platform.
+Responsive User Interface
+Interactive Frontend Components
+Backend Development
+RESTful API Integration
+02. EasyProperty 🏡
 
-**Technology Stack:**
-- Frontend: Next.js, TypeScript, Tailwind CSS
-- Database: PostgreSQL
-- ORM: Prisma
+A real-estate portal focused on simplifying property discovery, listing management, and property-related interactions through a centralized digital platform.
 
-**Key Development Areas:**
-- Property Listing & Management
-- Property Search & Comparison
-- User & Role Management
-- AI-Assisted Property Guidance
-- Database Architecture
+Technology Stack
 
+Frontend: Next.js, TypeScript, Tailwind CSS
+Database: PostgreSQL
+ORM: Prisma
 
+Key Development Areas
 
-## 🎓 Education
+Property Listing & Management
+Property Search & Comparison
+User & Role Management
+AI-Assisted Property Guidance
+Database Architecture
+📊 GitHub Statistics
 
-**Matriculation in Computer Science**  
-*Government Model High School, Bhakkar* | 2021 – 2023
+<div align="center">
 
-**Diploma of Associate Engineering (DAE) in Computer Information Technology (CIT)**  
-*Government College of Technology, Bhakkar* | 2024 – Present
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Huzaifa0135&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Huzaifa0135&layout=compact&theme=tokyonight&hide_border=true" />
 
+<br/><br/>
 
-## 📚 Currently Learning & Exploring
+<img width="65%" src="https://streak-stats.demolab.com?user=Huzaifa0135&theme=tokyonight&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" />
 
-- Advanced React.js and Next.js Development
-- TypeScript and Scalable Application Architecture
-- Database Design and Query Optimization
-- Backend Security and API Development
-- AI Integration in Modern Web Applications
+</div>
 
+🐍 Contribution Activity
 
+<div align="center">
 
-## 🤝 Let's Connect
+<img src="https://raw.githubusercontent.com/Huzaifa0135/Huzaifa0135/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 
-I'm always interested in connecting with developers, collaborating on meaningful projects, exchanging technical knowledge, and exploring opportunities to grow in the software development industry.
+</div>
 
-- **GitHub:** [Huzaifa0135](https://github.com/Huzaifa0135)
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
-- **Portfolio:** Coming Soon
+🎓 Education
 
+Matriculation in Computer Science
+Government Model High School, Bhakkar
+2021 – 2023
 
+Diploma of Associate Engineering (DAE) in Computer Information Technology (CIT)
+Government College of Technology, Bhakkar
+2024 – Present
 
-## 💡 My Development Philosophy
+📚 Currently Learning & Exploring
+Advanced React.js and Next.js Development
+TypeScript & Scalable Application Architecture
+Database Design & Query Optimization
+Backend Security & API Development
+AI Integration in Modern Web Applications
+🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Huzaifa0135">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+<div align="center">
+
+📧 Open to collaboration, knowledge sharing, and exciting development opportunities.
+
+</div>
+
+💡 My Development Philosophy
+
+<div align="center">
 
 "Building better solutions through continuous learning, thoughtful engineering, and clean code."
 
----
+</div>
+
+<div align="center">
 
 ⭐ Thanks for visiting my GitHub profile!
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:075985,100:06B6D4&height=120&section=footer" />
+
+</div>

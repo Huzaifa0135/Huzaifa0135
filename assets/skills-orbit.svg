@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-label="Skills: HTML, CSS, JavaScript, React, TypeScript, Node.js, Express, MongoDB, Tailwind CSS, Git">
+  <rect x="1" y="1" width="878" height="318" rx="18" fill="#121212" stroke="#2a1f1f"/>
+  <ellipse cx="440" cy="160" rx="330" ry="112" fill="none" stroke="#2a1f1f" stroke-width="1.5" stroke-dasharray="3 6"/>
+  <ellipse cx="440" cy="160" rx="260" ry="78" fill="none" stroke="#241919" stroke-width="1"/>
+  <!-- HA monogram -->
+  <circle cx="440" cy="160" r="46" fill="#1c1414" stroke="#FF3B2F" stroke-width="2"/>
+  <g stroke-linecap="butt" fill="none">
+    <path d="M423 140V180" stroke="#f5f5f5" stroke-width="5"/>
+    <path d="M457 140V180" stroke="#f5f5f5" stroke-width="5"/>
+    <path d="M417 182L440 136L463 182" stroke="#1c1414" stroke-width="9" stroke-linejoin="miter"/>
+    <path d="M423 168H457" stroke="#f5f5f5" stroke-width="5"/>
+    <path d="M417 182L440 136L463 182" stroke="#FF3B2F" stroke-width="5" stroke-linejoin="miter"/>
+  </g>
+  <circle cx="440" cy="136" r="3" fill="#FF3B2F"/>
+  <g>
+    <rect x="-37" y="-16" width="74" height="32" rx="16" fill="#1c1414" stroke="#2a1f1f"/>
+    <circle cx="-21" cy="0" r="5" fill="#e34f26"/>
+    <text x="8" y="4.5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f5f5f5">HTML</text>
+    <animateMotion dur="36s" begin="-0.0s" repeatCount="indefinite" path="M 770 160 A 330 112 0 1 1 110 160 A 330 112 0 1 1 770 160"/>
+  </g>
+  <g>
+    <rect x="-37" y="-16" width="74" height="32" rx="16" fill="#1c1414" stroke="#2a1f1f"/>
+    <circle cx="-21" cy="0" r="5" fill="#2965f1"/>
+    <text x="8" y="4.5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f5f5f5">CSS</text>
+    <animateMotion dur="36s" begin="-3.6s" repeatCount="indefinite" path="M 770 160 A 330 112 0 1 1 110 160 A 330 112 0 1 1 770 160"/>
+  </g>
+  <g>
+    <rect x="-55" y="-16" width="110" height="32" rx="16" fill="#1c1414" stroke="#2a1f1f"/>
+    <circle cx="-39" cy="0" r="5" fill="#f7df1e"/>
+    <text x="8" y="4.5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f5f5f5">JavaScript</text>
+    <animateMotion dur="36s" begin="-7.2s" repeatCount="indefinite" path="M 770 160 A 330 112 0 1 1 110 160 A 330 112 0 1 1 770 160"/>
+  </g>
+  <g>
+    <rect x="-37" y="-16" width="74" height="32" rx="16" fill="#1c1414" stroke="#2a1f1f"/>
+    <circle cx="-21" cy="0" r="5" fill="#61dafb"/>
+    <text x="8" y="4.5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f5f5f5">React</text>
+    <animateMotion dur="36s" begin="-10.8s" repeatCount="indefinite" path="M 770 160 A 330 112 0 1 1 110 160 A 330 112 0 1 1 770 160"/>
+  </g>
+  <g>
+    <rect x="-55" y="-16" width="110" height="32" rx="16" fill="#1c1414" stroke="#2a1f1f"/>
+    <circle cx="-39" cy="0" r="5" fill="#3178c6"/>
+    <text x="8" y="4.5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f5f5f5">TypeScript</text>
+    <animateMotion dur="36s" begin="-14.4s" repeatCount="indefinite" path="M 770 160 A 330 112 0 1 1 110 160 A 330 112 0 1 1 770 160"/>
+  </g>
+  <g>
+    <rect x="-43" y="-16" width="86" height="32" rx="16" fill="#1c1414" stroke="#2a1f1f"/>
+    <circle cx="-27" cy="0" r="5" fill="#68a063"/>
+    <text x="8" y="4.5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f5f5f5">Node.js</text>
+    <animateMotion dur="36s" begin="-18.0s" repeatCount="indefinite" path="M 770 160 A 330 112 0 1 1 110 160 A 330 112 0 1 1 770 160"/>
+  </g>
+  <g>
+    <rect x="-43" y="-16" width="86" height="32" rx="16" fill="#1c1414" stroke="#2a1f1f"/>
+    <circle cx="-27" cy="0" r="5" fill="#a3a3a3"/>
+    <text x="8" y="4.5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f5f5f5">Express</text>
+    <animateMotion dur="36s" begin="-21.6s" repeatCount="indefinite" path="M 770 160 A 330 112 0 1 1 110 160 A 330 112 0 1 1 770 160"/>
+  </g>
+  <g>
+    <rect x="-43" y="-16" width="86" height="32" rx="16" fill="#1c1414" stroke="#2a1f1f"/>
+    <circle cx="-27" cy="0" r="5" fill="#47a248"/>
+    <text x="8" y="4.5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f5f5f5">MongoDB</text>
+    <animateMotion dur="36s" begin="-25.2s" repeatCount="indefinite" path="M 770 160 A 330 112 0 1 1 110 160 A 330 112 0 1 1 770 160"/>
+  </g>
+  <g>
+    <rect x="-47" y="-16" width="94" height="32" rx="16" fill="#1c1414" stroke="#2a1f1f"/>
+    <circle cx="-31" cy="0" r="5" fill="#38bdf8"/>
+    <text x="8" y="4.5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f5f5f5">Tailwind</text>
+    <animateMotion dur="36s" begin="-28.8s" repeatCount="indefinite" path="M 770 160 A 330 112 0 1 1 110 160 A 330 112 0 1 1 770 160"/>
+  </g>
+  <g>
+    <rect x="-37" y="-16" width="74" height="32" rx="16" fill="#1c1414" stroke="#2a1f1f"/>
+    <circle cx="-21" cy="0" r="5" fill="#f05033"/>
+    <text x="8" y="4.5" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f5f5f5">Git</text>
+    <animateMotion dur="36s" begin="-32.4s" repeatCount="indefinite" path="M 770 160 A 330 112 0 1 1 110 160 A 330 112 0 1 1 770 160"/>
+  </g>
+</svg>

@@ -6,7 +6,7 @@
 
 **MERN Stack Developer** · Bhakkar, Pakistan
 
-[Portfolio](https://huzaifa-builds.vercel.app) · [Email](mailto:huzaifaofficial135@gmail.com)
+<a href="https://huzaifa-builds.vercel.app"><img src="assets/button-portfolio.svg" height="44" alt="Portfolio" /></a>&nbsp;<a href="mailto:huzaifaofficial135@gmail.com"><img src="assets/button-email.svg" height="44" alt="Email" /></a>
 
 </div>
 
